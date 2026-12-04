@@ -201,6 +201,3 @@ winlog.channel : "Microsoft-Windows-Sysmon/Operational" and event.code : "1" and
 - Excluding the Setup log from Rule 6 is acceptable here, but a production rule should always alert on clearing the Security and System logs.
 - Everything was tested with built-in Windows commands on one lab machine. There was no real attacker tooling.
 
-## Screenshots
-
-The `screenshots/` folder holds the rule details page and the alert list for each rule.
